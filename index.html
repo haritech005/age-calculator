@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | Calculate Your Exact Age</title>
+    <meta name="description" content="Calculate your exact age in years, months, and days with fun statistics. Fully responsive and modern design.">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="main-card">
+            <h1 class="title">Age Calculator</h1>
+            
+            <div class="input-group">
+                <label for="dob">Enter your date of birth</label>
+                <input type="date" id="dob" name="dob">
+            </div>
+
+            <button id="calculate-btn">Calculate My Age</button>
+
+            <div id="error-message" class="error-message hidden"></div>
+
+            <div id="result-container" class="result-container hidden">
+                <div class="age-main">
+                    <div class="age-item">
+                        <span id="years" class="number">0</span>
+                        <span class="label">Years</span>
+                    </div>
+                    <div class="age-item">
+                        <span id="months" class="number">0</span>
+                        <span class="label">Months</span>
+                    </div>
+                    <div class="age-item">
+                        <span id="days" class="number">0</span>
+                        <span class="label">Days</span>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <div class="fun-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Total Days Lived:</span>
+                        <span id="total-days" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Total Hours Lived:</span>
+                        <span id="total-hours" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Day of birth:</span>
+                        <span id="birth-day" class="stat-value">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
